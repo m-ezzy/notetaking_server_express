@@ -5,7 +5,7 @@ let allRouter = Router();
 let notesRouter = Router();
 
 notesRouter
-.post("/", note.list)
+.get("/", note.list)
 .post("/detail", note.detail)
 .post("/create", note.create)
 .post("/update", note.update)

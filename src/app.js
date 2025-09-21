@@ -6,12 +6,9 @@ import express from 'express';
 import cors from 'cors';
 
 import { connectDatabase } from './database.js';
-import { clearDatabase, populateDatabase } from './seeder.js';
 import routes from './routes.js';
 
 await connectDatabase();
-// await clearDatabase();
-// await populateDatabase();
 
 const port = process.env.PORT || 8000;
 const app = express();

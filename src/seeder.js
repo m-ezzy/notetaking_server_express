@@ -27,17 +27,18 @@ async function clearDatabase () {
 		console.log("database cleared");
 	} catch (error) {
 		console.log(`${error.message}`)
-  }
+	}
 }
 async function populateDatabase () {
 	try {
 		// mongoose.connection.db.createCollection("users");
 
 		await Note.insertMany(notesData);
-		console.log("sample date loaded in database");
-  } catch (error) {
+		console.log("sample data loaded in database");
+	} catch (error) {
 		console.log(`${error.message}`);
-  }
+	}
 }
 
-export { clearDatabase, populateDatabase }
+clearDatabase();
+populateDatabase();
